@@ -1,0 +1,6 @@
+{
+  "name": "TimesFM Stock Forecasting Dashboard",
+  "description": "An interactive stock forecasting dashboard that triggers TimesFM 2.5 BigQuery ML SQL queries and streams 3-year predictions directly to Google Sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
